@@ -10,8 +10,8 @@ SAFE_ID = re.compile(r"^[a-z][a-z0-9-]{1,63}$")
 SAFE_ICON = re.compile(r"^[a-z0-9.]{2,60}$")
 CAPABILITIES = {"ish_shell", "wk_browser", "calendar", "brightroom_photo"}
 SYSTEM_CAPABILITIES = {
-    "user_interaction", "memory", "scheduled_tasks", "conversation_title", "clipboard", "location",
-    "plugins", "conversations", "agents", "skills", "models", "environments",
+    "user_interaction", "memory", "scheduled_tasks", "clipboard", "location",
+    "plugins", "mcp", "conversations", "agents", "skills", "models", "environments",
 }
 
 
